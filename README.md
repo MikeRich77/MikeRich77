@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Mike Rich 👋
 
-<!--
-**MikeRich77/MikeRich77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Co-founder of **Legacy Builders** — an AI-assisted web development studio building fast, professional websites for local businesses. Based in Estepona, Spain.
 
-Here are some ideas to get you started:
+### What I do
+- Design and build landing pages and small business websites using AI-assisted workflows (Claude Code)
+- Currently open to freelance web development projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ### Featured work
+  - 🪒 **[D'DVD Barber Shop](https://github.com/MikeRich77/legacybuilders-ddvd-barbershop)** — real client project · [live demo](https://mikerich77.github.io/legacybuilders-ddvd-barbershop/)
+  - ⚖️ **[Law Firm Landing](https://github.com/MikeRich77/legacybuilders-law-firm-landing)** — portfolio piece · [live demo](https://mikerich77.github.io/legacybuilders-law-firm-landing/)
+
+    ### Open to freelance work
+    If you run a local business and need a fast, modern website, reach out through any of the pinned repositories above.
